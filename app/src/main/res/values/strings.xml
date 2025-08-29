@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="label_add_to_do">Add To-Do</string>
+    <string name="label_title">Title</string>
+    <string name="label_description">Description</string>
+    <string name="label_add">ADD</string>
+    <string name="label_to_do_list">To-Do List</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="show_list">Show List</string>
+    <string name="no_item_added">No Item Added</string>
+</resources>
